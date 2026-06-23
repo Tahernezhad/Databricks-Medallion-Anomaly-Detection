@@ -1,0 +1,48 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# ---- IDE / editors ----
+.idea/
+.vscode/
+*.swp
+*~
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+
+# ---- LibreOffice / Office lock & temp files ----
+.~lock.*#
+~$*
+
+# ---- Claude Code local config ----
+.claude/
+
+# ---- Databricks auth (NEVER commit credentials) ----
+.databrickscfg
+*.netrc
+
+# ---- Generated data (recreate with: python generate_telemetry.py) ----
+telemetry_raw.csv
+anomaly_labels.csv
+batches/
+*.dbc
+
+# ---- Local temp / logs ----
+*.log
+tmp/
+
+# ---- Presentation (kept local, not on GitHub) ----
+presentation/

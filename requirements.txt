@@ -1,0 +1,19 @@
+# Python dependencies for local development.
+# (On Databricks the runtime already provides most of these.)
+
+# --- data generation (generate_telemetry.py) ---
+numpy
+pandas
+
+# --- pipeline: run the Spark notebooks locally (also provided by Databricks) ---
+pyspark>=3.5,<3.6
+
+# --- dashboard ---
+plotly
+folium
+
+# --- machine learning (anomaly detection) ---
+scikit-learn
+
+# --- presentation builder (optional) ---
+python-pptx

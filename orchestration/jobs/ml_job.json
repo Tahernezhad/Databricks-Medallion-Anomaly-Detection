@@ -1,0 +1,16 @@
+{
+  "name": "Micromobility_ML",
+  "description": "Job C - unsupervised anomaly detection (Isolation Forest). Triggered by the pipeline job (Job B) after the Gold layer is built; can also be run on its own.",
+  "tags": { "project": "drive35", "layer": "ml" },
+  "max_concurrent_runs": 1,
+  "tasks": [
+    {
+      "task_key": "ml_isolation_forest",
+      "description": "Train Isolation Forest on gold.train_telemetry_normal, score gold.eval_telemetry_labeled, write gold.anomaly_pred_iforest + gold.iforest_metrics.",
+      "notebook_task": {
+        "notebook_path": "/Workspace/Users/fredtaher88@gmail.com/HMI/micromobility/ml/isolation_forest_baseline",
+        "source": "WORKSPACE"
+      }
+    }
+  ]
+}

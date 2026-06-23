@@ -1,0 +1,20 @@
+{
+  "name": "Micromobility_Data_Feeder",
+  "description": "Job A - every 2 minutes, drips one staged batch file into the telemetry landing volume. This is the 'data arrival' tick that triggers Job B.",
+  "tags": { "project": "drive35", "layer": "orchestration" },
+  "schedule": {
+    "quartz_cron_expression": "0 0/2 * * * ?",
+    "timezone_id": "UTC",
+    "pause_status": "PAUSED"
+  },
+  "max_concurrent_runs": 1,
+  "tasks": [
+    {
+      "task_key": "feed_next_batch",
+      "notebook_task": {
+        "notebook_path": "/Workspace/Users/fredtaher88@gmail.com/HMI/micromobility/orchestration/feed_next_batch",
+        "source": "WORKSPACE"
+      }
+    }
+  ]
+}
